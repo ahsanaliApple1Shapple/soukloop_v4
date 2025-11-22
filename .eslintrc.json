@@ -1,0 +1,24 @@
+{
+  "root": true,
+  "extends": [
+    "next/core-web-vitals",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:tailwindcss/recommended"
+  ],
+  "parser": "@typescript-eslint/parser",
+  "plugins": ["@typescript-eslint", "tailwindcss"],
+  "settings": {
+    "next": { "rootDir": ["app/*/"] }
+  },
+  "rules": {
+    "@typescript-eslint/no-explicit-any": "warn",
+    "react/jsx-key": "error",
+    "@typescript-eslint/no-unused-vars": [
+      "warn",
+      { "args": "none", "varsIgnorePattern": "^_", "argsIgnorePattern": "^_" }
+    ],
+    "react/no-unescaped-entities": "warn",
+    "tailwindcss/no-contradicting-classname": "warn"
+  }
+}
+
